@@ -1,12 +1,12 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "A full-screen terminal workspace for one project: preview and edit files, review changes, run builds, open a shell, and run coding agents beside the preview.",
   "homepage": "https://starkdroid.github.io/Bento-Terminal/",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.10.0/bento_windows_amd64.exe",
-      "hash": "b276f0b39ce7c41d9dc273265cd808b0cea8f1ff0b0d70b63d56bdf0a0765438",
+      "url": "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_windows_amd64.exe",
+      "hash": "cf7af1ad7268e8f3eb7c3c75f587a5fa703fe639daa007b3fc8fa616d3163aa0",
       "bin": [
         [
           "bento_windows_amd64.exe",
@@ -15,8 +15,8 @@
       ]
     },
     "arm64": {
-      "url": "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.10.0/bento_windows_arm64.exe",
-      "hash": "3d9b57089e0c35f3b1421cd9eba36bab614bcc021b9e669f1f6ad0234f747af9",
+      "url": "https://github.com/StarkDroid/Bento-Terminal/releases/download/v0.11.0/bento_windows_arm64.exe",
+      "hash": "7959248f8a5ef8b8015bb7746fc3734c2994841d864fc7fef033e8337cc90109",
       "bin": [
         [
           "bento_windows_arm64.exe",
