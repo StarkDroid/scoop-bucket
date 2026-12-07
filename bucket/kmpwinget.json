@@ -1,13 +1,13 @@
 {
   "$schema": "https://raw.githubusercontent.com/ScoopInstaller/Scoop/master/schema.json",
-  "version": "2.3.0",
-  "description": "A fast, native WinGet GUI with app and driver updates, cleanup and system telemetry.",
+  "version": "2.5.0",
+  "description": "A fast, native WinGet GUI for Windows with app updates, driver updates and cleanup.",
   "homepage": "https://starkdroid.github.io/kmp-winget/",
   "license": "AGPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/StarkDroid/kmp-winget/releases/download/2.3.0/kmpwinget-2.3.0-portable.zip",
-      "hash": "1F8C32033B7FE58A337A492C5C80792A2FC867B0FCB6AF4EAD69D1B1B5A7341F"
+      "url": "https://github.com/StarkDroid/kmp-winget/releases/download/2.5.0/kmpwinget-2.5.0-portable.zip",
+      "hash": "43FC90476E2692E4307D6412641DF795AB181060A7118C8D2B1E2F109780112D"
     }
   },
   "bin": "kmpwinget.exe",
